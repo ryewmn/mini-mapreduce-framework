@@ -1,0 +1,6 @@
+MapReduce is a programming model for processing data in parallel.
+Map, shuffle, reduce: three simple stages, infinite possibilities.
+A quick brown fox jumps over the lazy dog and writes a few logs.
+The sun sets early in winter; the moon rises late in summer.
+Numbers and punctuation also count: 0123456789 !?,.;:'"-
+ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz
